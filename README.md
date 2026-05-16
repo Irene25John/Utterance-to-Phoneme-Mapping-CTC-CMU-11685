@@ -3,7 +3,7 @@
 
 Academic Competition / Project for 11-685: Introduction to Deep Learning (Spring 2026)  
 Carnegie Mellon University  
-Kaggle Competition: **[Utterance to Phoneme Mapping](https://www.kaggle.com/competitions/11785-hw-3-p-2-utterance-to-phoneme-mapping-spring-2026/leaderboard)**
+Kaggle Competition: Rank 120/257 · Private Score (Levenshtein distance): 4.84923 **[Utterance to Phoneme Mapping](https://www.kaggle.com/competitions/11785-hw-3-p-2-utterance-to-phoneme-mapping-spring-2026/leaderboard)**
 
 ---
 
@@ -68,7 +68,7 @@ Each utterance is a variable-length sequence of MFCC frames, and the correspondi
 | Optimizer | AdamW |
 | Batch size | 32 |
 | Max epochs | 60 |
-| Learning rate schedule | ReduceLROnPlateau |
+| Learning rate schedule | CosineAnnealingLR |
 | Conv layers | 2 (minimal, intentional) |
 | Encoder depth | Scaled up to compensate for shallow conv |
 | Decoding | Beam Search-5 |
